@@ -4,8 +4,15 @@ function displayMovie(name,href){
 	//okay perfect! Now we simply add the movie to the div and see what happens.
 	if(!href) href ={medium: "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png"};
 	let myImage = document.createElement("img");
+	let myContainer = document.createElement("span");
+	let myText = document.createElement("span");
+	myText.innerText = name;
+	myText.classList.add("text");
 	myImage.src = href.medium;
-	document.querySelector("#showList").append(myImage);
+	myContainer.append(myImage);
+	myContainer.append(myText);
+	myContainer.classList.add("container");
+	document.querySelector("#showList").append(myContainer);
 	
 }
 
